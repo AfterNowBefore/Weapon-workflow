@@ -1,0 +1,100 @@
+[
+  {
+    "family": "daylily-spear",
+    "triangles": 12416,
+    "vertices": 12294,
+    "parts": 45,
+    "regions": 9,
+    "length_mm": 2930.39,
+    "reach_mm": 1609.73,
+    "grip_mm": [
+      34.842,
+      35.2
+    ],
+    "matched_body_sha256": "9530bf69c669e90814d14448eb601ce9b97c138021efb3608a541840353fc9fa"
+  },
+  {
+    "family": "daylily-sword",
+    "triangles": 13320,
+    "vertices": 9872,
+    "parts": 70,
+    "regions": 9,
+    "length_mm": 1375.84,
+    "reach_mm": 1129.87,
+    "grip_mm": [
+      36.98,
+      33.908
+    ],
+    "matched_body_sha256": "c7733bb7f1f2af5fd1e39e89395dfe8a7cfe7fa69f5aab5472475cd8a74d7011"
+  },
+  {
+    "family": "inari-spear",
+    "triangles": 35388,
+    "vertices": 33007,
+    "parts": 573,
+    "regions": 11,
+    "length_mm": 2844.6,
+    "reach_mm": 1444.79,
+    "grip_mm": [
+      34.0,
+      34.34
+    ],
+    "matched_body_sha256": "c206b0f188f00d219c36989fb7308bacd9690067578c8c6f65e36b131d936a25"
+  },
+  {
+    "family": "inari-sword",
+    "triangles": 18340,
+    "vertices": 18990,
+    "parts": 273,
+    "regions": 11,
+    "length_mm": 1414.8,
+    "reach_mm": 1166.0,
+    "grip_mm": [
+      35.2,
+      35.54
+    ],
+    "matched_body_sha256": "339836dd19d5e2317c3efe45514208a339091ea9b013044de4b2cea8c7f3a1d5"
+  },
+  {
+    "family": "rabbit-spear",
+    "triangles": 81706,
+    "vertices": 93496,
+    "parts": 408,
+    "regions": 14,
+    "length_mm": 2980.0,
+    "reach_mm": 1537.0,
+    "grip_mm": [
+      32.0,
+      32.34
+    ],
+    "matched_body_sha256": "92b345adb72a02e3c4bfb4f52ab6b92f75b207d0d97b59218b00c53330f81ca3"
+  },
+  {
+    "family": "rabbit-sword",
+    "triangles": 42796,
+    "vertices": 49338,
+    "parts": 240,
+    "regions": 16,
+    "length_mm": 1399.0,
+    "reach_mm": 1162.0,
+    "grip_mm": [
+      143.027,
+      35.58
+    ],
+    "matched_body_sha256": "de84b6b135d104336cf253bfbe9ae1d527682147117ae6df52ceaade4720c1e9"
+  },
+  {
+    "family": "shrike-spear",
+    "triangles": 44408,
+    "vertices": 57471,
+    "parts": 67,
+    "regions": 16,
+    "length_mm": 2680.0,
+    "reach_mm": 1340.0,
+    "grip_mm": [
+      33.291,
+      29.401
+    ],
+    "matched_body_sha256": "d7e23e64c295806d817077917bd9a4d849075c21804ce87894df5bb6c305c66c"
+  }
+]
