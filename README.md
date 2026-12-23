@@ -1,5 +1,6 @@
 **Weapon-workflow**
 
+This workflow was designed strictly for Unity. No idea how the output will look with other engines. Will probably need custom shader. Does not include my custom shader at the moment, can upload if needed. 
 
 Agentic weapon creation workflow using python and blender. Have only tested with astra 6.3 extra, Neon extra, and opus 5.6 (did not generate the images done by Astra / Neon.)
 
@@ -20,14 +21,14 @@ Blender models can be further optimized too.
 
 | Entry | Purpose |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | Operating instructions, decision points and completion criteria |
-| [REQUIREMENTS.md](REQUIREMENTS.md) | Software, input checklist, missing information and original size rules |
-| [WORKFLOW.md](WORKFLOW.md) | Choosing silhouettes, measuring art, planning unseen depth, surface construction, critique and revision |
-| [TOOLS.md](TOOLS.md) | Commands, data formats, modeling API, inspection and troubleshooting |
-| [GAME.md](GAME.md) | Engine mapping, materials, fitting, motion, effects and performance checks |
-| [VALIDATION.md](VALIDATION.md) | Original production comparisons and portable smoke tests |
-| [templates](templates/) | Per-weapon generator, drawings, geometry inputs, design and handoff records |
-| [sheet.py](sheet.py) · [weapon.py](weapon.py) · [lib](lib/) | Offline design boards, Blender creation, validation, proof images and export |
+| [AGENTS.md] | Operating instructions, decision points and completion criteria |
+| [REQUIREMENTS.md]| Software, input checklist, missing information and original size rules |
+| [WORKFLOW.md]| Choosing silhouettes, measuring art, planning unseen depth, surface construction, critique and revision |
+| [TOOLS.md]| Commands, data formats, modeling API, inspection and troubleshooting |
+| [GAME.md] | Engine mapping, materials, fitting, motion, effects and performance checks |
+| [VALIDATION.md] | Original production comparisons and portable smoke tests |
+| [templates] | Per-weapon generator, drawings, geometry inputs, design and handoff records |
+| [sheet.py] · [weapon.py] · [lib] | Offline design boards, Blender creation, validation, proof images and export |
 
 ### Minimum setup
 
