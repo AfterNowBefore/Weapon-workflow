@@ -2,7 +2,9 @@
 
 This workflow was designed strictly for Unity. No idea how the output will look with other engines. Will probably need custom shader. Does not include my custom shader at the moment, can upload if needed. 
 
-Agentic weapon creation workflow using python and blender. Have only tested with astra 6.3 extra, Neon extra, and opus 5.6 (did not generate the images done by Astra / Neon.)
+Agentic weapon creation workflow using python and blender. Have only tested with Astra 6.3 extra, Neon extra, and Opus 5.6 (did not generate the reference images done by Astra / Neon).
+
+**I have not tried with lower thinking, in another test for a similar type of creation I used Astra 6.3 high to very dis-satisfactory results and have not tried since.**
 
 Blender models can be further optimized too.
 
